@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的婚礼邀请函</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft Yahei",sans-serif;
+            background: #fef6f8;
+            color: #5c2c36;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: #fff8fa;
+            overflow: hidden;
+        }
+        /* 封面 */
+        .cover {
+            height: 100vh;
+            background: linear-gradient(rgba(160,60,80,0.7),rgba(120,30,50,0.8)), url('https://picsum.photos/id/1035/800/1200') center/cover no-repeat;
+            color: #fff;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+        .cover h1 {
+            font-size: 42px;
+            margin-bottom:12px;
+            font-weight:normal;
+        }
+        .cover .name {
+            font-size:28px;
+            边距:16px 0;
+        }
+        .cover .tip {
+            margin-top:60px;
+            font-size:16px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce{
+            0%,100%{transform:translateY(0);}
+            50%{transform:translateY(8px);}
+        }
+        .section{
+            padding:45px 25px;
+            text-align:center;
+        }
+        .section-title{
+            font-size:26px;
+            color:#a03c50;
+            margin-bottom:24px;
+            position:relative;
+        }
+        .section-title::after{
+            content:"";
+            display:block;
+            width:60px;
+            height:2px;
+            background:#d8a0ac;
+            margin:10px auto;
+        }
+        .couple-text{
+            font-size:20px;
+            margin:20px 0;
+        }
+        .date-box{
+            margin:30px 0;
+            font-size:22px;
+        }
+        .address{
+            margin-top:15px;
+            font-size:17px;
+        }
+        .flow-list{
+            text-align:left;
+            max-width:420px;
+            margin:0 auto;
+        }
+        .flow-item{
+            padding:12px 0;
+            border-bottom:1px solid #f2d8dd;
+        }
+        .flow-time{
+            color:#a03c50;
+            font-weight:bold;
+        }
+        .message-box{
+            margin-top:25px;
+        }
+        textarea{
+            width:100%;
+            border:1px solid #e8c8cf;
+            border-radius:8px;
+            padding:12px;
+            font-size:16px;
+            background:#fff;
+        }
+        button{
+            上边距：12px；
+            内边距：10px 30px；
+            background:#a03c50;
+            color:white;
+            border:none;
+            border-radius:30px;
+            font-size:16px;
+        }
+        .footer{
+            padding:35px 20px;
+            text-align:center;
+            color:#885560;
+            font-size:15px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- 封面页 -->
+    <div class="cover">
+        <h1>诚邀您见证</h1>
+        <div class="name">新郎 &nbsp;XXX &nbsp;&nbsp;❤️&nbsp;&nbsp; 新娘 &nbsp;XXX</div>
+        <p>谨定于吉日举行婚礼</p>
+        <div class="tip">▼向下滑动查看邀请函</div>
+    </div>
+
+    <!-- 新人信息 -->
+    <div class="section">
+        <h2 class="section-title">我们结婚啦</h2>
+        <p class="couple-text">始于初见，止于终老<br>以爱之名，共度余生</p>
+    </div>
+
+    <!-- 时间地点 -->
+    <div class="section">
+        <h2 class="section-title">婚礼时间 · 地点</h2>
+        <div class="date-box">
+            📅 公历：2026年XX月XX日<br>
+            ⏰ 中午 11:00 签到 ｜ 12:00 仪式开始
+        </div>
+        <div class="address">
+            📍 婚礼地点：XX大酒店 XX宴会厅<br>
+            地址：XX市XX区XXXX路XXX号
+        </div>
+    </div>
+
+    <!-- 婚礼流程 -->
+    <div class="section">
+        <h2 class="section-title">婚礼流程</h2>
+        <div class="flow-list">
+            <div class="flow-item"><span class="flow-time">11:00</span> 宾客签到入场</div>
+            <div class="flow-item"><span class="flow-time">12:00</span> 婚礼仪式正式开始</div>
+            <div class="flow-item"><span class="flow-time">12:30</span> 新人敬酒</div>
+            <div class="flow-item"><span class="flow-time">13:00</span> 婚宴开席</div>
+        </div>
+    </div>
+
+    <!-- 留言祝福 -->
+    <div class="section">
+        <h2 class="section-title">送上您的祝福</h2>
+        <div class="message-box">
+            <textarea rows="4" placeholder="写下你的祝福..."></textarea>
+            <br>
+            <button>提交祝福</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        期待您的到来 · 共赴美好时刻❤️
+    </div>
+</div>
+<script>
+//简单提交祝福提示
+const btn = document.querySelector('button');
+btn.addEventListener('click',()=>{
+    alert("祝福已收到，感谢您！");
+    document.querySelector('textarea').value = '';
+})
+</script>
+</body>
+</html>
